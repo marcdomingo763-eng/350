@@ -1,0 +1,25 @@
+body{
+    font-family: Arial;
+    background-color: #f0f8ff;
+    margin: 40px;
+    text-align: center;
+}
+
+h1{
+    color: darkblue;
+    text-align: center;
+}
+
+h2{
+    color: darkred;
+    margin-top: 30px;
+}
+
+p{
+    font-size: 16px;
+}
+
+button{
+    color: rgb(255, 255, 255);
+    background-color: darkblue;
+}
